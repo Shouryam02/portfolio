@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shourya Manchikanti — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Shourya Manchikanti — projects, about me, and contact.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- animated background canvas -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="portfolio.html">SM</a>
+      <nav class="nav">
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Projects</a>
+        <a href="awards.html">Awards</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://vajran.com" target="_blank">Vajran</a>
+      </nav>
+      <a class="cta btn" href="portfolio.html">Enter Site</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="landing-hero container">
+      <h1>Hi, I’m <span class="accent">Shourya</span></h1>
+      <p class="lead">High school student focused on data science, programming, and building practical, tech-driven solutions. Explore my portfolio or visit my company — Vajran.</p>
+
+      <div class="landing-cta">
+        <a class="btn primary" href="portfolio.html">Enter Portfolio</a>
+        <a class="btn outline" href="https://vajran.com" target="_blank">Visit Vajran</a>
+      </div>
+
+      <a class="arrow-down" href="portfolio.html#about" aria-label="See more">⬇︎</a>
+    </section>
+
+    <section class="mini-features container">
+      <div class="cards" style="grid-template-columns:repeat(3,1fr);">
+        <article class="card">
+          <h3>Projects</h3>
+          <p>Interactive projects showcasing data analysis and web apps.</p>
+        </article>
+        <article class="card">
+          <h3>Experience</h3>
+          <p>FBLA competitor — State top 10 in Intro to Programming & Data Analysis.</p>
+        </article>
+        <article class="card">
+          <h3>Vajran</h3>
+          <p>Visit my company site for web design work — <a href="https://vajran.com" target="_blank">vajran.com</a>.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <strong>Shourya Manchikanti</strong></div>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">🐙</a>
+        <a href="#" aria-label="LinkedIn">🔗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

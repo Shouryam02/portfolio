@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shourya Manchikanti — Portfolio</title>
+  <meta name="description" content="Portfolio of Shourya Manchikanti — projects, about me, resume, and contact.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/">SM</a>
+      <nav class="nav">
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Projects</a>
+        <a href="awards.html">Awards</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://vajran.com" target="_blank">Vajran</a>
+      </nav>
+      <a class="cta btn" href="assets/resume.pdf" download="Shourya_Resume.pdf" id="downloadResume" target="_blank" rel="noopener">Resume</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h2>Portfolio Hub</h2>
+      <p class="lead">This site now uses separate pages for About, Education, Projects, Awards, and Contact. Each page is intentionally left blank so you can edit them directly.</p>
+
+      <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:18px">
+        <article class="card">
+          <h3><a href="about.html">About</a></h3>
+          <p>Blank page — edit to add your bio.</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="education.html">Education</a></h3>
+          <p>Blank page — add education details (schools, pathways, dual-enrollment).</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="projects.html">Projects</a></h3>
+          <p>Blank page — add project entries and links to demos/code.</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="awards.html">Awards</a></h3>
+          <p>Blank page — list your awards and achievements.</p>
+        </article>
+
+        <article class="card">
+          <h3><a href="contact.html">Contact</a></h3>
+          <p>Blank page — add contact form or contact details.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© <strong>Shourya Manchikanti</strong> </div>
+      <div class="socials">
+        <a href="https://github.com/shouryamanchikanti" aria-label="GitHub">🐙</a>
+        <a href="https://www.linkedin.com/" aria-label="LinkedIn">🔗</a>
+        <a href="https://vajran.com" aria-label="Vajran">🌐</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Resume modal shown when viewing via file:// to provide instructions -->
+  <div id="resumeModal" class="modal hidden" role="dialog" aria-hidden="true" aria-labelledby="resumeModalTitle">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h3 id="resumeModalTitle">Resume download tip</h3>
+      <p>If you preview the site by opening files directly (file://), some browsers won't download files. Run this command in the project folder and open <code>http://localhost:8000</code> in your browser:</p>
+      <pre class="cmd">python3 -m http.server</pre>
+      <div class="modal-actions">
+        <button class="btn primary" id="copyCmd">Copy command</button>
+        <button class="btn outline" id="closeModal">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
